@@ -38,7 +38,6 @@ return {
         "prismals",
         "pyright",
         "elixirls",
-        "omnisharp",
         "clojure_lsp",
         "rust_analyzer",
       },
@@ -54,7 +53,6 @@ return {
         "eslint_d",
         "clj-kondo",
         "trivy",
-        "rustfmt",
       },
     })
   end,
